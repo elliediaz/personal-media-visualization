@@ -1,5 +1,7 @@
 # Personal Media Visualization
 
+> 음악 파일 실시간 분석 및 52종 시각화 시스템 — 통계/예술/레트로 시각화, 메인프레임 스타일 GUI, REST API 제공
+
 개인 미디어 파일(특히 음악)에 대한 포괄적인 분석 및 시각화 시스템입니다. 실시간 음악 재생, 고급 오디오 분석, 통계적/예술적 시각화, 외부 API 통합을 통해 미디어 아트 연구를 지원합니다.
 
 ## 주요 기능
@@ -117,6 +119,8 @@ python run_gui.py -p green
 |--------|------|
 | `server` | API 서버 시작 (기본값) |
 | `dev` | 개발 모드로 서버 시작 (자동 리로드) |
+| `start` / `stop` / `restart` | 백그라운드 서버 시작 / 종료 / 재시작 (`run.sh` 전용) |
+| `status` / `logs` | 백그라운드 서버 상태 / 로그 보기 (`run.sh` 전용) |
 | `test` | 테스트 실행 |
 | `lint` | 코드 품질 검사 (ruff, black --check) |
 | `format` | 코드 포매팅 (black, ruff --fix) |
@@ -142,7 +146,7 @@ python run_gui.py -p green
 
 ```bash
 # 저장소 클론
-git clone https://github.com/yourusername/personal-media-visualization.git
+git clone https://github.com/elliediaz/personal-media-visualization.git
 cd personal-media-visualization
 
 # 가상 환경 생성
@@ -291,9 +295,6 @@ export PMV_API_PORT=8080
 ### 개발 환경 설정
 
 ```bash
-# pre-commit 훅 설치
-pre-commit install
-
 # 코드 포매팅
 ./run.sh format    # 또는 run.bat format
 
@@ -346,13 +347,12 @@ pre-commit install
 
 ## 라이선스
 
-MIT License
+이 프로젝트는 MIT 라이선스 하에 배포됩니다. 자세한 내용은 [`LICENSE`](LICENSE) 파일을 참조하세요.
 
 ## 감사의 말
 
 이 프로젝트는 다음 오픈소스 라이브러리들을 사용합니다:
 - librosa
-- essentia
 - pygame
 - FastAPI
 - 그 외 많은 훌륭한 라이브러리들

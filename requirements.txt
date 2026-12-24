@@ -3,12 +3,6 @@ librosa>=0.10.0
 soundfile>=0.12.0
 pydub>=0.25.0
 pygame>=2.5.0
-pyaudio>=0.2.13
-
-# 오디오 분석
-essentia>=2.1b6
-aubio>=0.4.9
-madmom>=0.16.1
 
 # 시각화
 matplotlib>=3.7.0
